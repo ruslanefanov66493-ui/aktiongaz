@@ -6,7 +6,8 @@
     { "source": "/produkciya-kotelnoe-oborudovanie", "destination": "/produkciya-kotelnye-ustanovki", "permanent": true },
     { "source": "/produkciya-regulyatory-davleniya", "destination": "/produkciya-grpsh", "permanent": true },
     { "source": "/produkciya-predohranitelnye-klapany", "destination": "/produkciya-grpsh", "permanent": true },
-    { "source": "/produkciya-truboprovodnye-detali", "destination": "/produkciya-gru", "permanent": true }
+    { "source": "/produkciya-truboprovodnye-detali", "destination": "/produkciya-gru", "permanent": true },
+    { "source": "/fotografii", "destination": "/produkciya", "permanent": true }
   ],
   "headers": [
     {
